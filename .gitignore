@@ -1,0 +1,10 @@
+src/
+build-*.log
+ROLLBACK_MK2.sh
+*.ko
+*.o
+*.cmd
+*.mod
+*.mod.c
+*.symvers
+modules.order
